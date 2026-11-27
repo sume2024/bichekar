@@ -73,3 +73,29 @@ Workflow-এ `permissions: contents: write` দেওয়া আছে। Reposit
 ## Original playlist formatting
 
 `output/working.m3u`-এ source playlist-এর header এবং প্রতিটি retained channel-এর সম্পূর্ণ original entry block হুবহু রাখা হয়। Channel name, logo, group, tvg-id, order এবং metadata rewrite করা হয় না। কেবল `OFFLINE` হিসেবে চিহ্নিত entry বাদ যায়। `UNSTABLE` entry-গুলো ভুলবশত বাদ না পড়ার জন্য working output-এ রাখা হয় এবং আলাদা `unstable.m3u`-তেও রিপোর্ট করা হয়।
+
+## অতিরিক্ত স্ট্রিম যাচাই (Web / M3U8 / TS / OTT)
+
+এই সংস্করণে URL-এর ধরন অনুযায়ী আলাদা পরীক্ষা হয়:
+
+- **M3U8/HLS:** playlist, master playlist-এর variant এবং অল্প কয়েকটি media segment পরীক্ষা করে।
+- **TS:** `.ts` URL-এ binary response ও MPEG-TS sync byte pattern পরীক্ষা করে।
+- **Web page:** পেজটি খোলে কি না দেখে; HTML page পাওয়া মানেই ভিডিও চলছে বলে ধরে না। এমন URL `UNSTABLE` হিসেবে থাকবে।
+- **OTT/Proxy:** OTT endpoint যদি HLS playlist বা TS media দেয়, সেই অনুযায়ী পরীক্ষা হয়। প্রক্সি/redirect URL-ও follow করা হয়।
+- **M3U headers:** `|User-Agent=...&Referer=...&Origin=...` ধরনের option থাকলে request-এ প্রয়োগ করা হয়; মূল M3U entry অপরিবর্তিত থাকে।
+
+**গুরুত্বপূর্ণ:** 401/403, timeout, 429, server error, geo restriction বা মেয়াদোত্তীর্ণ token-কে সরাসরি Offline ধরা হয় না; এগুলো `UNSTABLE` হয়। কেবল retry-এর পর HTTP 404/410 পাওয়া গেলে Offline ধরা হয়। DRM, login/cookie challenge বা provider-এর নিজস্ব app-only authorization থাকলে GitHub Actions থেকে প্রকৃত playback নিশ্চিত করা সম্ভব নাও হতে পারে। এই checker DRM bypass করে না।
+
+`working.m3u`-তে `OFFLINE` ছাড়া সব entry রাখা হয়, তাই `UNSTABLE` entry-ও বাদ যায় না। `verification_report.json`-এ `detected_type`, HTTP status, content type এবং বিস্তারিত কারণ দেখা যাবে।
+
+
+## চ্যানেল কাউন্ট স্ট্যাটাস
+
+প্রতিবার GitHub Actions রান হলে `output/status.txt` এবং Actions-এর **Summary** অংশে চ্যানেলের হিসাব দেখা যাবে:
+
+- **Confirmed working channels:** যেসব চ্যানেল পরীক্ষায় `WORKING` হয়েছে।
+- **Total entries in working.m3u:** `working.m3u`-তে থাকা মোট এন্ট্রি; এতে `WORKING` এবং সাময়িকভাবে `UNSTABLE`—দুটিই থাকে।
+- **Unstable channels:** যেগুলোকে নিশ্চিতভাবে কাজ করছে বলা যায়নি, তবে সাময়িক সমস্যা হতে পারে বলে `working.m3u` থেকে বাদ দেওয়া হয় না।
+- **Offline channels removed:** যেগুলো নিশ্চিত 404/410 হিসেবে শনাক্ত হয়েছে এবং `working.m3u` থেকে বাদ গেছে।
+
+GitHub repository-তে **Actions → সর্বশেষ IreenTV Stream Verification রান → Summary** খুললেই এই স্ট্যাটাস দেখা যাবে।
