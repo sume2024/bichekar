@@ -1,0 +1,10 @@
+{
+  "about": "Original mixed BD + International playlist. Entries and metadata are preserved; only confirmed OFFLINE channel entries are excluded from output/working.m3u.",
+  "sources": [
+    {
+      "name": "Romancecity BD + International Original Playlist",
+      "region": "All",
+      "url": "https://raw.githubusercontent.com/Romancecity/channel-filter/refs/heads/main/working_playlist.m3u"
+    }
+  ]
+}
