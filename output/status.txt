@@ -1,9 +1,9 @@
 IreenTV Stream Verification Status
-Confirmed working channels: 414 (BDIX: 1/34)
-Working by stream type: {"HLS": 101, "TS": 312, "AUDIO_STREAM": 1}
-Total entries in working.m3u: 414
-Unstable channels: 374
-Offline channels removed: 190
-Total checked: 978
+Confirmed working channels: 461 (BDIX: 12/37)
+Working by stream type: {"HLS": 127, "TS": 333, "AUDIO_STREAM": 1}
+Total entries in working.m3u: 461
+Unstable channels: 399
+Offline channels removed: 164
+Total checked: 1024
 Sources with errors: 0
-Updated at (UTC): 2026-12-21T15:27:50+00:00
+Updated at (UTC): 2026-12-21T22:49:11+00:00
