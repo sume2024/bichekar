@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-# Unstable channels: 789 | Updated: 2026-12-28T23:53:22+00:00
+# Unstable channels: 789 | Updated: 2026-12-29T05:07:46+00:00
 #EXTINF:-1 tvg-id="Combined_M3U_0_aHR0cHM6" tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
 
@@ -83,9 +83,6 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/CO
 
 #EXTINF:-1 tvg-id="Combined_M3U_151_aHR0cHM6" tvg-name="Colors Bangla" tvg-logo="https://i.ibb.co.com/2p677yw/Colors-Bangla-logo-svg.webp" group-title="Bangla",Colors Bangla
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/908654.m3u8
-
-#EXTINF:-1 tvg-id="Combined_M3U_161_aHR0cHM6" tvg-name="kolkata TV" tvg-logo="https://s3.aynaott.com/storage/c355110e9cbebd89649a95f0f0fd77da" group-title="Bangla",kolkata TV
-https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_164_aHR0cHM6" tvg-name="R Plus News" tvg-logo="https://rplus.in/wp-content/uploads/2025/06/RPLUS_NEWS.png" group-title="Bangla",R Plus News
 https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
@@ -294,6 +291,9 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 #EXTINF:-1 tvg-id="Combined_M3U_378_aHR0cHM6" tvg-name="Star Gold HD" tvg-logo="https://i.ibb.co.com/chYLCJfN/star-gold.png" group-title="Movies",Star Gold HD
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/STAR_GOLD_HD.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_379_aHR0cDov" tvg-name="Star Gold HD" tvg-logo="https://i.ibb.co.com/chYLCJfN/star-gold.png" group-title="Movies",Star Gold HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/3336.ts
+
 #EXTINF:-1 tvg-id="Combined_M3U_380_aHR0cDov" tvg-name="Star Gold HD" tvg-logo="https://i.ibb.co.com/chYLCJfN/star-gold.png" group-title="Movies",Star Gold HD
 http://ranapk-playlist.site/TATABD/play.php?id=66177
 
@@ -417,6 +417,9 @@ http://146.59.253.52:8080/hindihitshd/index.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_507_aHR0cHM6" tvg-name="Joo Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Joo_Music.png" group-title="Music",Joo Music
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_510_aHR0cHM6" tvg-name="Mastiii Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" group-title="Music",Mastiii Music
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+
 #EXTINF:-1 tvg-id="Combined_M3U_511_aHR0cHM6" tvg-name="Music Box Dance" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" group-title="Music",Music Box Dance
 https://raw.githubusercontent.com/Romancecity/chnnels/refs/heads/main/MusicBoxDance.m3u8
 
@@ -482,6 +485,12 @@ https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_553_aHR0cHM6" tvg-name="Zoom Music" tvg-logo="https://i.pinimg.com/originals/45/7e/3a/457e3aaf075e58defea4d9455fd79004.jpg" group-title="Music",Zoom Music
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_555_aHR0cDov" tvg-name="BEIN MOVIES PREMIER 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies",BEIN MOVIES PREMIER 1 HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12761.ts
+
+#EXTINF:-1 tvg-id="Combined_M3U_560_aHR0cDov" tvg-name="BEIN MOVIES ACTION 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies",BEIN MOVIES ACTION 2 HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12760.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_572_aHR0cHM6" tvg-name="Best Action Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BST-1737589548317.jpg" group-title="Movies",Best Action Movies
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_ACTION_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46d81239-7803-45e2-9341-99ca0226fb62/manifest.m3u8
@@ -798,9 +807,6 @@ http://212.5.144.156:8080/disney/index.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_988_aHR0cHM6" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DISNEY_HD.webp" group-title="Kids",DISNEY HINDI
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/DISNEY_HINDI.m3u8
 
-#EXTINF:-1 tvg-id="Combined_M3U_989_aHR0cDov" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/DISNEY_HD.webp" group-title="Kids",DISNEY HINDI
-http://ranapk-playlist.site/TATABD/play.php?id=167551
-
 #EXTINF:-1 tvg-id="Combined_M3U_995_aHR0cHM6" tvg-name="Jungle Book" tvg-logo="https://pash.ink/storage/uploads/JungleBook_Logo.png" group-title="Kids",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 
@@ -824,6 +830,9 @@ https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_1018_aHR0cHM6" tvg-name="POGO KIDS" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" group-title="Kids",POGO KIDS
 https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/POGO_KIDS.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_1021_aHR0cDov" tvg-name="Sonic" tvg-logo="https://i.postimg.cc/y8DJ4dpx/20240823_021302.png" group-title="Kids",Sonic
+http://ranapk-playlist.site/TATABD/play.php?id=34011
 
 #EXTINF:-1 tvg-id="Combined_M3U_1025_aHR0cHM6" tvg-name="Sony YaY" tvg-logo="https://i.postimg.cc/jSBDsbBX/20240823_021324.png" group-title="Kids",Sony YaY
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373067.m3u8
@@ -1908,9 +1917,6 @@ https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_5_aHR0cHM6" tvg-name="Channel I" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_400x400.jpg" group-title="Bangla",Channel I
 https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_6_aHR0cHM6" tvg-name="Somoy TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg" group-title="Bangla",Somoy TV
-https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_5_7_aHR0cHM6" tvg-name="Jamuna TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4be60fcb499d59949c222f746ece58f4_playmist_jamuna_tv_400x400.jpg" group-title="Bangla",Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 
@@ -1926,9 +1932,6 @@ https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_11_aHR0cHM6" tvg-name="NTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg" group-title="Bangla",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_13_aHR0cHM6" tvg-name="RTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg" group-title="Bangla",RTV
-https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_5_15_aHR0cHM6" tvg-name="ETV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0b5269c6ae6e8c382e43c2be02789c60_playmist_etv_400x400.jpg" group-title="Bangla",ETV
 https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
 
@@ -1938,20 +1941,14 @@ https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_17_aHR0cHM6" tvg-name="Bangla Vision" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_15c72a2cb794593278c9e7efe4df32d5_playmist_bangla_vision_400x400.jpg" group-title="Bangla",Bangla Vision
 https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_18_aHR0cHM6" tvg-name="ATN Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg" group-title="Bangla",ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
+#EXTINF:-1 tvg-id="Example_M3U_5_19_aHR0cHM6" tvg-name="Deepto TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_ebcb173e194bfeede20303e348b80999_playmist_deepto_tv_400x400.jpg" group-title="Bangla",Deepto TV
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_20_aHR0cHM6" tvg-name="Ekattor TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg" group-title="Bangla",Ekattor TV
 https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_21_aHR0cHM6" tvg-name="DBC News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg" group-title="Bangla",DBC News
-https://tvsen6.aynaott.com/pF66TkzxfnunGSbfh/index.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_5_23_aHR0cHM6" tvg-name="Maasranga TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg" group-title="Bangla",Maasranga TV
 https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_5_24_aHR0cHM6" tvg-name="Ekhon TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_2ae0833e484c0a032e46050cbb8c9cc0_playmist_ekhon_tv_400x400.jpg" group-title="Bangla",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_25_aHR0cHM6" tvg-name="Bangla TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg" group-title="Bangla",Bangla TV
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
@@ -1962,11 +1959,11 @@ https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_27_aHR0cHM6" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" group-title="Bangla",Asian TV
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_28_aHR0cHM6" tvg-name="Bijoy TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg" group-title="Bangla",Bijoy TV
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_5_29_aHR0cHM6" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="Bangla",Boishakhi TV
 https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_5_30_aHR0cHM6" tvg-name="Channel 9" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg" group-title="Bangla",Channel 9
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_31_aHR0cHM6" tvg-name="Desh TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c852d6eba40e680a258e9e18aff2d9f2_playmist_desh_tv_400x400.jpg" group-title="Bangla",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
@@ -1976,9 +1973,6 @@ https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_33_aHR0cHM6" tvg-name="Global TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg" group-title="Bangla",Global TV
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_5_34_aHR0cHM6" tvg-name="Mohona TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg" group-title="Bangla",Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_35_aHR0cHM6" tvg-name="My TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_6131ede1b10602da29f1271fff0cda77_playmist_my_tv_400x400.jpg" group-title="Bangla",My TV
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
@@ -2010,9 +2004,6 @@ https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_51_aHR0cHM6" tvg-name="FIFA+" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg" group-title="Sports",FIFA+
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_52_aHR0cHM6" tvg-name="Golf Channel" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_bf450d05727fd678bee456e883af98e8_playmist_golf_channel_400x400.jpg" group-title="Sports",Golf Channel
-https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_5_53_aHR0cHM6" tvg-name="NFL Network" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_cadf0a534c4de626332004067cee3103_playmist_nfl_network400x400.jpg" group-title="Sports",NFL Network
 https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
 
@@ -2034,11 +2025,11 @@ https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_5_65_aHR0cHM6" tvg-name="Enter 10 Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg" group-title="Kolkata",Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_68_aHR0cHM6" tvg-name="Sangeet Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg" group-title="Kolkata",Sangeet Bangla
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+#EXTINF:-1 tvg-id="Example_M3U_5_74_aHR0cHM6" tvg-name="Goldmines Bollywood" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/11e8e13a9149c40a88859cdc0fd5f6c3.jpg" group-title="Indian",Goldmines Bollywood
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_5_73_aHR0cHM6" tvg-name="Goldmines" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f102735d68ece1e00316c6187b9ad340_playmist_goldmines_400x400.jpg" group-title="Indian",Goldmines
-https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
+#EXTINF:-1 tvg-id="Example_M3U_5_75_aHR0cHM6" tvg-name="Goldmines Movies" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3f22715a97b25bb49be73ed06edcabef_playmist_goldmines_movies_400x400.jpg" group-title="Indian",Goldmines Movies
+https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_77_aHR0cHM6" tvg-name="ABC News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a806cf1e3ba0981e00a8f340fab8a6f8_playmist_abc_news_400x400.jpg" group-title="News",ABC News
 https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8
@@ -2063,9 +2054,6 @@ https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_85_aHR0cHM6" tvg-name="Fox News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_8d6efb719d7295f50d5cbb49e3a11a0f_playmist_fox_news400x400.jpg" group-title="News",Fox News
 https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_5_97_aHR0cHM6" tvg-name="Khushboo" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1544964341f4ed337430057b9634b1ad_playmist_khushboo_400x400.jpg" group-title="Movies",Khushboo
-https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_5_101_aHR0cHM6" tvg-name="MTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_79fbc39a1e2b6627305b440da7c524d7_playmist_mtv_400x400.jpg" group-title="Music",MTV
 https://tvsen6.aynaott.com/mtv/index.m3u8
@@ -2220,6 +2208,9 @@ https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.clo
 #EXTINF:-1 tvg-id="Example_M3U_6_271_aHR0cHM6" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_quran_al_kareem_tv.png" group-title="Islamic TV",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
+#EXTINF:-1 tvg-id="Example_M3U_6_272_aHR0cDov" tvg-name="Al Sunnah TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg" group-title="Islamic TV",Al Sunnah TV
+http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Example_M3U_6_273_aHR0cHM6" tvg-name="BAHRAIN QURAN" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png" group-title="Islamic TV",BAHRAIN QURAN
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 
@@ -2228,6 +2219,9 @@ https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_275_aHR0cHM6" tvg-name="Madani TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/madani_tv.png" group-title="Islamic TV",Madani TV
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_6_282_aHR0cDov" tvg-name="QURAN" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png" group-title="Islamic TV",QURAN
+http://m.live.net.sa:1935/live/quran/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_285_aHR0cHM6" tvg-name="Quran Live" tvg-logo="https://ui-avatars.com/api/?name=Quran%20Live&background=17324d&color=ffffff&size=256&length=3&format=png" group-title="Islamic TV",Quran Live
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
@@ -2285,6 +2279,9 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 
 #EXTINF:-1 tvg-id="Example_M3U_6_338_aHR0cHM6" tvg-name="ENT | DANGAL 2" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_2.png" group-title="Hindi",ENT | DANGAL 2
 https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_6_341_aHR0cHM6" tvg-name="ENT | DD National HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png" group-title="Hindi",ENT | DD National HD
+https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_342_aHR0cHM6" tvg-name="ENT | Shemaroo TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/Shemaroo_TV.svg" group-title="Hindi",ENT | Shemaroo TV
 https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
@@ -2360,6 +2357,9 @@ https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xia
 
 #EXTINF:-1 tvg-id="Example_M3U_6_399_aHR0cHM6" tvg-name="Al Jazeera English HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/al_jazeera_english_hd.png" group-title="International News",Al Jazeera English HD
 https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_6_400_aHR0cHM6" tvg-name="CNN International" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png" group-title="International News",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_401_aHR0cHM6" tvg-name="CNN USA" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_usa.png" group-title="International News",CNN USA
 https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8
