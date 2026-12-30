@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-# Offline channels: 153 | Updated: 2026-12-30T01:55:08+00:00
+# Offline channels: 152 | Updated: 2026-12-30T09:08:27+00:00
 #EXTINF:-1 tvg-id="Combined_M3U_6_aHR0cDov" tvg-name="ATN BANGLA HD" tvg-logo="https://i.postimg.cc/pXTP3Vty/20260918-105226.png" group-title="Bangla",ATN BANGLA HD
 http://103.89.248.130:8082/ATN-BANGLA/index.m3u8
 
@@ -14,6 +14,9 @@ http://103.89.248.130:8082/ATN-NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_11_aHR0cDov" tvg-name="Atn News" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1739962961772.png" group-title="Bangla",Atn News
 http://103.165.93.31:8095/atnNews/video.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_13_aHR0cHM6" tvg-name="ATN UK" tvg-logo="https://i.ytimg.com/vi/GRCWbI5ZSFg/maxresdefault.jpg" group-title="Bangla",ATN UK
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=82
 
 #EXTINF:-1 tvg-id="Combined_M3U_16_aHR0cDov" tvg-name="Bangla TV" tvg-logo="https://i.postimg.cc/15jySx9q/20260918-105617.png" group-title="Bangla",Bangla TV
 http://116.204.149.16/banglatv/index.m3u8
@@ -30,6 +33,9 @@ http://198.195.239.50:8095/BTV.HD/index.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_29_aHR0cDov" tvg-name="Channel 1" tvg-logo="https://i.postimg.cc/QdKhx6tn/20260918-110445.png" group-title="Bangla",Channel 1
 http://103.135.253.32:8080/Channel-1/index.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_31_aHR0cHM6" tvg-name="Channel 24 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png" group-title="Bangla",Channel 24 HD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=87
+
 #EXTINF:-1 tvg-id="Combined_M3U_33_aHR0cDov" tvg-name="Channel 9" tvg-logo="https://i.postimg.cc/gkTGp9Y8/20260918-105823.png" group-title="Bangla",Channel 9
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts
 
@@ -44,9 +50,6 @@ http://103.165.93.31:8095/deepto/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_48_aHR0cDov" tvg-name="Desh TV" tvg-logo="https://i.postimg.cc/Kj9x4wtT/20260917-204336.png" group-title="Bangla",Desh TV
 http://103.89.248.130:8082/DESH/index.m3u8
-
-#EXTINF:-1 tvg-id="Combined_M3U_49_aHR0cDov" tvg-name="Duronto TV" tvg-logo="https://i.postimg.cc/J73yRzgj/Duronto-tv.png" group-title="Kids",Duronto TV
-http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/433.ts
 
 #EXTINF:-1 tvg-id="Combined_M3U_51_aHR0cDov" tvg-name="Duronto TV" tvg-logo="https://i.postimg.cc/J73yRzgj/Duronto-tv.png" group-title="Kids",Duronto TV
 http://103.135.253.32:8080/DORONTU-TV/index.m3u8
@@ -98,6 +101,9 @@ http://116.204.149.16/maasranga/index.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_81_aHR0cDov" tvg-name="Mohona TV" tvg-logo="https://i.postimg.cc/4y8snqVD/20260917-203419.png" group-title="Bangla",Mohona TV
 http://103.89.248.130:8082/MOHONA-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_83_aHR0cHM6" tvg-name="Movie Bangla" tvg-logo="https://i.postimg.cc/Wzs1d0KC/20260917-183444.png" group-title="Movies",Movie Bangla
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=104
 
 #EXTINF:-1 tvg-id="Combined_M3U_85_aHR0cDov" tvg-name="My TV" tvg-logo="https://i.postimg.cc/mDsbnQbk/20260917-203116.png" group-title="BANGLA",My TV
 http://103.89.248.130:8082/MY-TV/index.m3u8
@@ -155,6 +161,9 @@ http://103.89.248.130:8082/T-SPORTS/index.m3u8
 
 #EXTINF:-1 tvg-id="Combined_M3U_133_aHR0cDov" tvg-name="T Sports HD" tvg-logo="https://i.postimg.cc/fLcbW8HQ/20260917-182941.png" group-title="Sports",T Sports HD
 http://198.195.239.50:8095/T-SPORTS-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Combined_M3U_138_aHR0cHM6" tvg-name="AAKASH AATH" tvg-logo="https://karthavya.com/wp-content/uploads/2022/12/akash-bangla.jpg" group-title="Bangla",AAKASH AATH
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=79
 
 #EXTINF:-1 tvg-id="Combined_M3U_146_aHR0cDov" tvg-name="Colors Bangla Cinema" tvg-logo="https://i.ibb.co.com/vxg5pDdJ/Colors-Bangla-Cinema.png" group-title="Movies",Colors Bangla Cinema
 http://103.89.248.130:8082/COLORS-BANGLA-CINEMA/index.m3u8
@@ -381,11 +390,8 @@ http://103.89.248.130:8082/nat-geo-wild/index.m3u8
 #EXTINF:-1 tvg-id="Combined_M3U_1065_aHR0cDov" tvg-name="National Geography" tvg-logo="https://i.ibb.co.com/v4Vs7JJ6/ns.webp" group-title="Documentary",National Geography
 http://103.89.248.130:8082/National-geo-graphy-bangla/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_4_18_aHR0cDov" tvg-name="Channel 24 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/ta/main/custom_logos/channel_24.png" group-title="News",Channel 24 HD
-http://tv.cloudcdn.me:80/live.ts?deviceMac=00:1A:79:0E:F8:A1&channelId=87&uid=15301&extension=m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_4_26_aHR0cDov" tvg-name="GAZI TV" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/ta/main/custom_logos/gazi_tv.png" group-title="Entertainment",GAZI TV
-http://tv.cloudcdn.me:80/live.ts?deviceMac=00:1A:79:0E:F8:A1&channelId=98&uid=15301&extension=m3u8
+#EXTINF:-1 tvg-id="Example_M3U_5_92_aHR0cHM6" tvg-name="Sadhna Prime News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ad482966b8ccc41fc9bd98dd9382ff0d_playmist_sadhna_prime_news_400x400.jpg" group-title="News",Sadhna Prime News
+https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_6_aHR0cDov" tvg-name="ANANDA TV HD" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png" group-title="Bangla",ANANDA TV HD
 http://103.135.253.32:8080/Anando-TV/index.m3u8
@@ -405,9 +411,6 @@ http://103.135.253.32:8080/Indipendent/index.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_6_30_aHR0cDov" tvg-name="BD | JAMUNA TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jamuna_tv.png" group-title="Bangla",BD | JAMUNA TV
 http://103.135.253.32:8080/Jamuna-TV/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_31_aHR0cDov" tvg-name="BD | NEWS 21 BANGLA" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_news_21_bangla.jpg" group-title="Bangla",BD | NEWS 21 BANGLA
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Example_M3U_6_45_aHR0cDov" tvg-name="BTV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/btv_hd.svg" group-title="Bangla",BTV HD
 http://103.135.253.32:8080/BTV/index.m3u8
 
@@ -423,39 +426,33 @@ http://103.151.61.12/COLORS_BANHLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Example_M3U_6_74_aHR0cDov" tvg-name="DEEPTO TV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" group-title="Bangla",DEEPTO TV HD
 http://103.135.253.32:8080/Deepto-TV/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_178_aHR0cDov" tvg-name="Star Jalsha" tvg-logo="https://dtil.tmsimg.com/assets/s143819_ld_h15_aa.png?lock=720x540" group-title="Bangla",Star Jalsha
-http://103.151.60.162:2122/play/a00w/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_6_188_aHR0cDov" tvg-name="Zee Bangla" tvg-logo="https://i.postimg.cc/wjWkWhzp/Zee-bangla.png" group-title="Bangla",Zee Bangla
+#EXTINF:-1 tvg-id="Example_M3U_6_189_aHR0cDov" tvg-name="Zee Bangla" tvg-logo="https://i.postimg.cc/wjWkWhzp/Zee-bangla.png" group-title="Bangla",Zee Bangla
 http://103.159.180.34:5001/live/625.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_189_aHR0cDov" tvg-name="Zee Bangla Cinema" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_bangla_cinema.png" group-title="Bangla",Zee Bangla Cinema
+#EXTINF:-1 tvg-id="Example_M3U_6_190_aHR0cDov" tvg-name="Zee Bangla Cinema" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_bangla_cinema.png" group-title="Bangla",Zee Bangla Cinema
 http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_206_aHR0cDov" tvg-name="CR | Ten Sports HD" tvg-logo="https://www.medianews4u.com/wp-content/uploads/2015/02/df8bdc0787eb68c35292ff74fa60466b-2-3.jpg" group-title="Sports",CR | Ten Sports HD
+#EXTINF:-1 tvg-id="Example_M3U_6_208_aHR0cDov" tvg-name="CR | Ten Sports HD" tvg-logo="https://www.medianews4u.com/wp-content/uploads/2015/02/df8bdc0787eb68c35292ff74fa60466b-2-3.jpg" group-title="Sports",CR | Ten Sports HD
 http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_248_aHR0cDov" tvg-name="Star Sports Select 1 HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_sports_select_1_hd.png" group-title="Sports",Star Sports Select 1 HD
+#EXTINF:-1 tvg-id="Example_M3U_6_250_aHR0cDov" tvg-name="Star Sports Select 1 HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_sports_select_1_hd.png" group-title="Sports",Star Sports Select 1 HD
 http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_253_aHR0cDov" tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ten_cricket.png" group-title="Sports",Ten Cricket
+#EXTINF:-1 tvg-id="Example_M3U_6_255_aHR0cDov" tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ten_cricket.png" group-title="Sports",Ten Cricket
 http://103.135.253.32:8080/TEN-CRECKET/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_300_aHR0cHM6" tvg-name="Manoranjan TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/manoranjan_tv.png" group-title="Hindi Movie",Manoranjan TV
-https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8
-
-#EXTINF:-1 tvg-id="Example_M3U_6_310_aHR0cDov" tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_cinema_hd.png" group-title="Hindi Movie",Zee Cinema HD
+#EXTINF:-1 tvg-id="Example_M3U_6_312_aHR0cDov" tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_cinema_hd.png" group-title="Hindi Movie",Zee Cinema HD
 http://103.135.253.32:8080/ZEE-CINEMA/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_317_aHR0cDov" tvg-name="EN | Movies Now" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_movies_now.png" group-title="English Movie",EN | Movies Now
+#EXTINF:-1 tvg-id="Example_M3U_6_319_aHR0cDov" tvg-name="EN | Movies Now" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_movies_now.png" group-title="English Movie",EN | Movies Now
 http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_335_aHR0cDov" tvg-name="ENT | Colors Rishtey" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_colors_rishtey.png" group-title="Hindi",ENT | Colors Rishtey
+#EXTINF:-1 tvg-id="Example_M3U_6_337_aHR0cDov" tvg-name="ENT | Colors Rishtey" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_colors_rishtey.png" group-title="Hindi",ENT | Colors Rishtey
 http://103.172.29.30:9991/stream/channelid/1367268710
 
-#EXTINF:-1 tvg-id="Example_M3U_6_341_aHR0cDov" tvg-name="Sony Entertainment HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_entertainment_hd.png" group-title="Hindi",Sony Entertainment HD
+#EXTINF:-1 tvg-id="Example_M3U_6_343_aHR0cDov" tvg-name="Sony Entertainment HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_entertainment_hd.png" group-title="Hindi",Sony Entertainment HD
 http://103.135.253.32:8080/SONY-ENTARTANMEN/index.m3u8
 
-#EXTINF:-1 tvg-id="Example_M3U_6_365_aHR0cDov" tvg-name="Discovery Hindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_hindi.png" group-title="Documentary & Info",Discovery Hindi
+#EXTINF:-1 tvg-id="Example_M3U_6_367_aHR0cDov" tvg-name="Discovery Hindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_hindi.png" group-title="Documentary & Info",Discovery Hindi
 http://103.135.253.32:8080/DISCOVERY/tracks-v1a1/mono.m3u8
 
