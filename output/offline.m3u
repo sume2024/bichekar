@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-# Offline channels: 153 | Updated: 2026-12-30T22:49:59+00:00
+# Offline channels: 157 | Updated: 2026-12-31T03:15:16+00:00
 #EXTINF:-1 tvg-id="Combined_M3U_6_aHR0cDov" tvg-name="ATN BANGLA HD" tvg-logo="https://i.postimg.cc/pXTP3Vty/20260918-105226.png" group-title="Bangla",ATN BANGLA HD
 http://103.89.248.130:8082/ATN-BANGLA/index.m3u8
 
@@ -378,6 +378,9 @@ http://fluxviptrx.re:80/play/live.php?mac=00:1A:79:34:30:31&stream=811949&extens
 #EXTINF:-1 tvg-id="Combined_M3U_1006_aHR0cDov" tvg-name="Nick" tvg-logo="https://i.postimg.cc/GtzBrs18/20240823_021125.png" group-title="Kids",Nick
 http://198.195.239.50:8095/nick/index.m3u8
 
+#EXTINF:-1 tvg-id="Combined_M3U_1019_aHR0cDov" tvg-name="Sonic" tvg-logo="https://i.postimg.cc/y8DJ4dpx/20240823_021302.png" group-title="Kids",Sonic
+http://tv.cloudcdn.me:80/live.ts?channelId=90243&deviceMac=00:1A:79:F2:0F:96
+
 #EXTINF:-1 tvg-id="Combined_M3U_1020_aHR0cDov" tvg-name="Sonic" tvg-logo="https://i.postimg.cc/y8DJ4dpx/20240823_021302.png" group-title="Kids",Sonic
 http://198.195.239.50:8095/sonic/index.m3u8
 
@@ -395,6 +398,15 @@ http://103.89.248.130:8082/National-geo-graphy-bangla/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_4_18_aHR0cDov" tvg-name="Channel 24 HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/ta/main/custom_logos/channel_24.png" group-title="News",Channel 24 HD
 http://tv.cloudcdn.me:80/live.ts?deviceMac=00:1A:79:0E:F8:A1&channelId=87&uid=15301&extension=m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_5_33_aHR0cHM6" tvg-name="Global TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg" group-title="Bangla",Global TV
+https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_5_72_aHR0cHM6" tvg-name="Goldmines" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f102735d68ece1e00316c6187b9ad340_playmist_goldmines_400x400.jpg" group-title="Indian",Goldmines
+https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
+
+#EXTINF:-1 tvg-id="Example_M3U_5_96_aHR0cHM6" tvg-name="Khushboo" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1544964341f4ed337430057b9634b1ad_playmist_khushboo_400x400.jpg" group-title="Movies",Khushboo
+https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-id="Example_M3U_6_4_aHR0cDov" tvg-name="ANANDA TV HD" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png" group-title="Bangla",ANANDA TV HD
 http://103.135.253.32:8080/Anando-TV/index.m3u8
